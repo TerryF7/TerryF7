@@ -28,12 +28,12 @@
 <p align="center">
   <img
     height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=terryf7&amp;layout=compact&amp;theme=transparent&amp;hide_border=true"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=terryf7&amp;layout=compact&amp;theme=transparent&amp;hide_border=true"
     alt="Most Used Languages"
   />
   <img
     height="170"
-    src="https://github-readme-stats.vercel.app/api?username=terryf7&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true"
+    src="https://github-stats-extended.vercel.app/api?username=terryf7&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true"
     alt="GitHub Stats"
   />
 </p>
