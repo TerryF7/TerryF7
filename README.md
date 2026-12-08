@@ -1,7 +1,7 @@
 <h1 align="center">Terry Feng</h1>
 
 <p align="center">
-  <a href="https://terryfeng.com/">Personal website</a>
+  <a href="https://terryfeng.com/">Homepage</a>
   &nbsp;·&nbsp;
   <a href="mailto:me@terryfeng.com">Email</a>
 </p>
