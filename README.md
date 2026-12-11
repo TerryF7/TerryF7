@@ -10,8 +10,6 @@
 
 <p align="center">
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
-  <img alt="C" src="https://img.shields.io/badge/C-00599C?style=for-the-badge&amp;logo=c&amp;logoColor=white">
-  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-51489D?style=for-the-badge&amp;logo=c%2B%2B&amp;logoColor=white">
   <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black">
   <img alt="Git" src="https://img.shields.io/badge/Git-C43D2D?style=for-the-badge&amp;logo=git&amp;logoColor=white">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-1769AA?style=for-the-badge&amp;logo=docker&amp;logoColor=white">
