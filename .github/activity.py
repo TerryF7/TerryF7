@@ -14,8 +14,13 @@ query($from: DateTime!, $to: DateTime!) {
     contributionsCollection(from: $from, to: $to) {
       contributionCalendar { totalContributions }
       totalCommitContributions
-      totalRepositoriesWithContributedCommits
     }
+    # Match the GitHub profile UI's contribution types, including owned repos.
+    repositoriesContributedTo(
+      first: 1
+      includeUserRepositories: true
+      contributionTypes: [COMMIT, ISSUE, PULL_REQUEST, REPOSITORY]
+    ) { totalCount }
     repositories(first: 100, privacy: PUBLIC, isFork: false, ownerAffiliations: [OWNER]) {
       pageInfo { hasNextPage }
       nodes {
@@ -61,23 +66,24 @@ def language_shares(repos):
 ICONS = json.loads(Path(__file__).with_name("language-icons.json").read_text())
 
 
-def render(activity, shares, dark):
+def render(user, shares, dark):
     ink, muted, line, accent = (
         ("#f0f6fc", "#abb9c9", "#303b48", "#79c0ff") if dark else
         ("#1f2937", "#526072", "#d8e0e8", "#0969da")
     )
     colors = ("#408bef", "#22b8a5", "#a885ef", "#8996a7")
+    activity = user["contributionsCollection"]
     metrics = [
         (activity["contributionCalendar"]["totalContributions"], "Contributions"),
         (activity["totalCommitContributions"], "Commits"),
-        (activity["totalRepositoriesWithContributedCommits"], "Repositories"),
+        (user["repositoriesContributedTo"]["totalCount"], "Repositories"),
     ]
     description = ", ".join(f"{n:,} {label.lower()}" for n, label in metrics)
     height = 282 if shares else 142
     svg = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 {height}" width="600" height="{height}" role="img" aria-labelledby="title desc">',
         '<title id="title">The past year on GitHub</title>',
-        f'<desc id="desc">{description}. Repositories count those with commits.</desc>',
+        f'<desc id="desc">{description}. Repository count follows GitHub Activity overview for the account generating this graphic.</desc>',
         f'<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" fill="{ink}">',
         f'<path d="M144 24h7l5-12 7 23 5-11h7" stroke="{accent}" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
         '<text x="186" y="31" font-size="24" font-weight="650">The past year on GitHub</text>',
@@ -118,5 +124,5 @@ if __name__ == "__main__":
     shares = language_shares(user["repositories"])
     assets = Path(__file__).resolve().parents[1] / "assets"
     for theme in ("light", "dark"):
-        graphic = render(user["contributionsCollection"], shares, theme == "dark")
+        graphic = render(user, shares, theme == "dark")
         (assets / f"activity-{theme}.svg").write_text(graphic, encoding="utf-8")

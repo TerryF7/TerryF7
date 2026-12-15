@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 282" width="600" height="282" role="img" aria-labelledby="title desc">
 <title id="title">The past year on GitHub</title>
-<desc id="desc">316 contributions, 297 commits, 7 repositories. Repositories count those with commits.</desc>
+<desc id="desc">317 contributions, 298 commits, 12 repositories. Repository count follows GitHub Activity overview for the account generating this graphic.</desc>
 <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" fill="#1f2937">
 <path d="M144 24h7l5-12 7 23 5-11h7" stroke="#0969da" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="186" y="31" font-size="24" font-weight="650">The past year on GitHub</text>
 <path d="M200 61v58" stroke="#d8e0e8"/>
 <path d="M400 61v58" stroke="#d8e0e8"/>
-<text x="100" y="94" fill="#0969da" font-size="46" font-weight="700" text-anchor="middle">316</text>
+<text x="100" y="94" fill="#0969da" font-size="46" font-weight="700" text-anchor="middle">317</text>
 <text x="100" y="123" fill="#526072" font-size="21" text-anchor="middle">Contributions</text>
-<text x="300" y="94" fill="#0969da" font-size="46" font-weight="700" text-anchor="middle">297</text>
+<text x="300" y="94" fill="#0969da" font-size="46" font-weight="700" text-anchor="middle">298</text>
 <text x="300" y="123" fill="#526072" font-size="21" text-anchor="middle">Commits</text>
-<text x="500" y="94" fill="#0969da" font-size="46" font-weight="700" text-anchor="middle">7</text>
+<text x="500" y="94" fill="#0969da" font-size="46" font-weight="700" text-anchor="middle">12</text>
 <text x="500" y="123" fill="#526072" font-size="21" text-anchor="middle">Repositories</text>
 <text x="14" y="169" font-size="20" font-weight="600">Languages</text>
 <clipPath id="bar"><rect x="14" y="183" width="572" height="10" rx="5"/></clipPath>

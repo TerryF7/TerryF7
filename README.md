@@ -9,6 +9,6 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
-    <img width="600" src="./assets/activity-light.svg" alt="GitHub contributions, commits and repositories with commits over the past year, plus a language breakdown of my public repositories">
+    <img width="600" src="./assets/activity-light.svg" alt="GitHub contributions, commits and repositories contributed to over the past year, plus a language breakdown of my public repositories">
   </picture>
 </p>
